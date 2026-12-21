@@ -56,7 +56,7 @@ int main() {
         return 1;
     }
 
-    // Validate year (adjust lower bound if historical/BCE years are needed)
+    // Validate year
     if (year < 1) {
         printf("Invalid date: year must be >= 1.\n");
         return 0;
@@ -68,7 +68,7 @@ int main() {
         return 0;
     }
 
-    // Days in each month
+    // Days in each month (index 0 unused)
     int days_in_month[] = {
         0, 31, 28, 31, 30, 31, 30,
         31, 31, 30, 31, 30, 31
